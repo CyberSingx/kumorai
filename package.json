@@ -1,0 +1,31 @@
+{
+  "name": "kumorai",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Kumorai, a blind box NFT collection: ERC721A sale, Chainlink VRF reveal, on-chain trait draw, off-chain image composition",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@chainlink/contracts": "2.0.0",
+    "@openzeppelin/contracts": "5.6.1",
+    "@openzeppelin/merkle-tree": "1.0.8",
+    "erc721a": "4.3.0",
+    "sharp": "0.35.6",
+    "viem": "2.58.15"
+  },
+  "devDependencies": {
+    "forge-std": "https://codeload.github.com/foundry-rs/forge-std/tar.gz/refs/tags/v1.18.0"
+  },
+  "scripts": {
+    "allowlist": "node scripts/allowlist.mjs",
+    "layers": "node scripts/placeholder-layers.mjs",
+    "compose": "node scripts/compose.mjs",
+    "metadata": "node scripts/metadata.mjs",
+    "upload": "node scripts/upload.mjs",
+    "test": "forge test",
+    "demo": "bash scripts/local-demo.sh"
+  },
+  "license": "MIT"
+}
