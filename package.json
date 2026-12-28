@@ -20,7 +20,7 @@
   },
   "scripts": {
     "allowlist": "node scripts/allowlist.mjs",
-    "layers": "node scripts/placeholder-layers.mjs",
+    "layers": "node scripts/draw-layers.mjs",
     "compose": "node scripts/compose.mjs",
     "metadata": "node scripts/metadata.mjs",
     "upload": "node scripts/upload.mjs",

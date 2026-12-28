@@ -49,7 +49,7 @@ owner "fulfillLocal(uint256)" 1
 echo "seed: $(cast call "$DRAWER" "seed()(uint256)" --rpc-url "$RPC_URL")"
 
 step "Compose images and metadata"
-node scripts/placeholder-layers.mjs
+node scripts/draw-layers.mjs
 node scripts/compose.mjs
 node scripts/metadata.mjs reveal $STAND_IN_CID
 
