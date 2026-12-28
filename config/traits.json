@@ -5,53 +5,53 @@
       "folder": "background",
       "options": [
         {
-          "name": "Sky",
-          "file": "sky.png",
+          "name": "Stone",
+          "file": "stone.png",
           "weight": 1600
         },
         {
-          "name": "Mint",
-          "file": "mint.png",
+          "name": "Mist",
+          "file": "mist.png",
           "weight": 1500
         },
         {
-          "name": "Peach",
-          "file": "peach.png",
+          "name": "Sage",
+          "file": "sage.png",
           "weight": 1400
-        },
-        {
-          "name": "Lavender",
-          "file": "lavender.png",
-          "weight": 1300
         },
         {
           "name": "Sand",
           "file": "sand.png",
-          "weight": 1200
+          "weight": 1300
         },
         {
-          "name": "Rose",
-          "file": "rose.png",
-          "weight": 1000
+          "name": "Blush",
+          "file": "blush.png",
+          "weight": 1200
         },
         {
           "name": "Slate",
           "file": "slate.png",
+          "weight": 1000
+        },
+        {
+          "name": "Mustard",
+          "file": "mustard.png",
           "weight": 800
         },
         {
-          "name": "Sunset",
-          "file": "sunset.png",
+          "name": "Dusk",
+          "file": "dusk.png",
           "weight": 600
         },
         {
-          "name": "Night",
-          "file": "night.png",
+          "name": "Sea of Clouds",
+          "file": "sea-of-clouds.png",
           "weight": 400
         },
         {
-          "name": "Gold",
-          "file": "gold.png",
+          "name": "Golden Hour",
+          "file": "golden-hour.png",
           "weight": 200
         }
       ]
@@ -61,29 +61,54 @@
       "folder": "character",
       "options": [
         {
-          "name": "Fair",
-          "file": "fair.png",
-          "weight": 3200
+          "name": "Red",
+          "file": "red.png",
+          "weight": 2400
         },
         {
-          "name": "Tan",
-          "file": "tan.png",
-          "weight": 3000
+          "name": "Orange",
+          "file": "orange.png",
+          "weight": 1600
         },
         {
-          "name": "Brown",
-          "file": "brown.png",
-          "weight": 2800
+          "name": "Yellow",
+          "file": "yellow.png",
+          "weight": 1500
         },
         {
-          "name": "Azure",
-          "file": "azure.png",
-          "weight": 800
+          "name": "Pink",
+          "file": "pink.png",
+          "weight": 1200
         },
         {
-          "name": "Spirit",
-          "file": "spirit.png",
+          "name": "Green",
+          "file": "green.png",
+          "weight": 1200
+        },
+        {
+          "name": "Plum",
+          "file": "plum.png",
+          "weight": 900
+        },
+        {
+          "name": "Peach",
+          "file": "peach.png",
+          "weight": 600
+        },
+        {
+          "name": "Zebra",
+          "file": "zebra.png",
+          "weight": 300
+        },
+        {
+          "name": "Heirloom",
+          "file": "heirloom.png",
           "weight": 200
+        },
+        {
+          "name": "Ghost",
+          "file": "ghost.png",
+          "weight": 100
         }
       ]
     },
@@ -92,54 +117,54 @@
       "folder": "clothing",
       "options": [
         {
-          "name": "White Tee",
-          "file": "white-tee.png",
-          "weight": 1600
+          "name": "Garden Raincoat",
+          "file": "garden-raincoat.png",
+          "weight": 1400
+        },
+        {
+          "name": "Varsity Jacket",
+          "file": "varsity-jacket.png",
+          "weight": 1300
         },
         {
           "name": "Black Hoodie",
           "file": "black-hoodie.png",
-          "weight": 1500
-        },
-        {
-          "name": "Denim Jacket",
-          "file": "denim-jacket.png",
           "weight": 1400
         },
         {
-          "name": "Red Kimono",
-          "file": "red-kimono.png",
-          "weight": 1200
+          "name": "Denim Overalls",
+          "file": "denim-overalls.png",
+          "weight": 1300
         },
         {
-          "name": "Green Parka",
-          "file": "green-parka.png",
-          "weight": 1200
-        },
-        {
-          "name": "Striped Shirt",
-          "file": "striped-shirt.png",
-          "weight": 1100
-        },
-        {
-          "name": "School Uniform",
-          "file": "school-uniform.png",
+          "name": "Indigo Kimono",
+          "file": "indigo-kimono.png",
           "weight": 900
         },
         {
-          "name": "Leather Jacket",
-          "file": "leather-jacket.png",
-          "weight": 600
+          "name": "Orange Puffer",
+          "file": "orange-puffer.png",
+          "weight": 1100
+        },
+        {
+          "name": "Chef Whites",
+          "file": "chef-whites.png",
+          "weight": 800
+        },
+        {
+          "name": "Camo Jacket",
+          "file": "camo-jacket.png",
+          "weight": 800
+        },
+        {
+          "name": "Striped Sweater",
+          "file": "striped-sweater.png",
+          "weight": 800
         },
         {
           "name": "Samurai Armor",
           "file": "samurai-armor.png",
-          "weight": 350
-        },
-        {
-          "name": "Golden Robe",
-          "file": "golden-robe.png",
-          "weight": 150
+          "weight": 200
         }
       ]
     },
@@ -148,44 +173,54 @@
       "folder": "mouth",
       "options": [
         {
-          "name": "Smile",
-          "file": "smile.png",
-          "weight": 2000
+          "name": "Open Smile",
+          "file": "open-smile.png",
+          "weight": 1500
         },
         {
-          "name": "Neutral",
-          "file": "neutral.png",
-          "weight": 2000
+          "name": "Smile",
+          "file": "smile.png",
+          "weight": 1700
+        },
+        {
+          "name": "Flat",
+          "file": "flat.png",
+          "weight": 1600
         },
         {
           "name": "Frown",
           "file": "frown.png",
-          "weight": 1600
+          "weight": 1300
+        },
+        {
+          "name": "Fang",
+          "file": "fang.png",
+          "weight": 800
         },
         {
           "name": "Grin",
           "file": "grin.png",
-          "weight": 1500
-        },
-        {
-          "name": "Open",
-          "file": "open.png",
-          "weight": 1200
-        },
-        {
-          "name": "Bubblegum",
-          "file": "bubblegum.png",
           "weight": 900
         },
         {
-          "name": "Grass",
-          "file": "grass.png",
-          "weight": 600
+          "name": "Tongue",
+          "file": "tongue.png",
+          "weight": 700
         },
         {
-          "name": "Fangs",
-          "file": "fangs.png",
-          "weight": 200
+          "name": "Shocked",
+          "file": "shocked.png",
+          "weight": 700
+        },
+        {
+          "name": "Basil Sprig",
+          "file": "basil-sprig.png",
+          "weight": 300
+        },
+        {
+          "name": "Wavy",
+          "file": "wavy.png",
+          "weight": 500
         }
       ]
     },
@@ -194,44 +229,54 @@
       "folder": "eyes",
       "options": [
         {
-          "name": "Brown",
-          "file": "brown.png",
-          "weight": 2200
-        },
-        {
-          "name": "Black",
-          "file": "black.png",
-          "weight": 2000
-        },
-        {
-          "name": "Blue",
-          "file": "blue.png",
+          "name": "Half-Lidded",
+          "file": "half-lidded.png",
           "weight": 1700
         },
         {
-          "name": "Green",
-          "file": "green.png",
-          "weight": 1500
+          "name": "Dots",
+          "file": "dots.png",
+          "weight": 1800
         },
         {
-          "name": "Closed",
-          "file": "closed.png",
+          "name": "Wink",
+          "file": "wink.png",
           "weight": 1200
         },
         {
-          "name": "Red",
-          "file": "red.png",
+          "name": "Sleepy",
+          "file": "sleepy.png",
+          "weight": 1300
+        },
+        {
+          "name": "Angry",
+          "file": "angry.png",
+          "weight": 1000
+        },
+        {
+          "name": "Wide",
+          "file": "wide.png",
           "weight": 900
         },
         {
-          "name": "Lightning",
-          "file": "lightning.png",
-          "weight": 350
+          "name": "Starry",
+          "file": "starry.png",
+          "weight": 300
         },
         {
-          "name": "Fire",
-          "file": "fire.png",
-          "weight": 150
+          "name": "Round Glasses",
+          "file": "round-glasses.png",
+          "weight": 900
+        },
+        {
+          "name": "Shades",
+          "file": "shades.png",
+          "weight": 600
+        },
+        {
+          "name": "Dizzy",
+          "file": "dizzy.png",
+          "weight": 300
         }
       ]
     },
@@ -240,53 +285,53 @@
       "folder": "hair",
       "options": [
         {
-          "name": "Black Short",
-          "file": "black-short.png",
+          "name": "Leafy Mop",
+          "file": "leafy-mop.png",
+          "weight": 1800
+        },
+        {
+          "name": "Short Crop",
+          "file": "short-crop.png",
           "weight": 1600
         },
         {
-          "name": "Brown Short",
-          "file": "brown-short.png",
-          "weight": 1500
-        },
-        {
-          "name": "Blonde Bob",
-          "file": "blonde-bob.png",
-          "weight": 1300
-        },
-        {
-          "name": "Black Long",
-          "file": "black-long.png",
+          "name": "Spiky",
+          "file": "spiky.png",
           "weight": 1200
         },
         {
-          "name": "Pink Bob",
-          "file": "pink-bob.png",
+          "name": "Sprout",
+          "file": "sprout.png",
           "weight": 1100
         },
         {
-          "name": "Blue Spiky",
-          "file": "blue-spiky.png",
+          "name": "Tomato Flower",
+          "file": "tomato-flower.png",
+          "weight": 800
+        },
+        {
+          "name": "Autumn Leaves",
+          "file": "autumn-leaves.png",
+          "weight": 800
+        },
+        {
+          "name": "Straw Hat",
+          "file": "straw-hat.png",
           "weight": 1000
         },
         {
-          "name": "White Long",
-          "file": "white-long.png",
-          "weight": 900
+          "name": "Beanie",
+          "file": "beanie.png",
+          "weight": 1000
         },
         {
-          "name": "Red Spiky",
-          "file": "red-spiky.png",
-          "weight": 700
-        },
-        {
-          "name": "Green Mohawk",
-          "file": "green-mohawk.png",
+          "name": "Hachimaki",
+          "file": "hachimaki.png",
           "weight": 500
         },
         {
-          "name": "Rainbow",
-          "file": "rainbow.png",
+          "name": "Crown",
+          "file": "crown.png",
           "weight": 200
         }
       ]
@@ -296,53 +341,53 @@
       "folder": "hand",
       "options": [
         {
-          "name": "None",
-          "file": "none.png",
-          "weight": 2400
+          "name": "Garden Fork",
+          "file": "garden-fork.png",
+          "weight": 1600
         },
         {
-          "name": "Tea",
-          "file": "tea.png",
+          "name": "Watering Can",
+          "file": "watering-can.png",
           "weight": 1400
         },
         {
-          "name": "Book",
-          "file": "book.png",
-          "weight": 1300
-        },
-        {
-          "name": "Skateboard",
-          "file": "skateboard.png",
+          "name": "Ketchup Bottle",
+          "file": "ketchup-bottle.png",
           "weight": 1200
         },
         {
-          "name": "Umbrella",
-          "file": "umbrella.png",
-          "weight": 1100
+          "name": "Tomato Juice",
+          "file": "tomato-juice.png",
+          "weight": 1300
+        },
+        {
+          "name": "Paper Umbrella",
+          "file": "paper-umbrella.png",
+          "weight": 1000
+        },
+        {
+          "name": "Paper Lantern",
+          "file": "paper-lantern.png",
+          "weight": 900
         },
         {
           "name": "Katana",
           "file": "katana.png",
-          "weight": 900
+          "weight": 500
         },
         {
-          "name": "Lantern",
-          "file": "lantern.png",
-          "weight": 700
+          "name": "Dango Skewer",
+          "file": "dango-skewer.png",
+          "weight": 1200
         },
         {
-          "name": "Fan",
-          "file": "fan.png",
-          "weight": 600
+          "name": "Cloud Balloon",
+          "file": "cloud-balloon.png",
+          "weight": 800
         },
         {
-          "name": "Fireball",
-          "file": "fireball.png",
-          "weight": 300
-        },
-        {
-          "name": "Golden Katana",
-          "file": "golden-katana.png",
+          "name": "Golden Fork",
+          "file": "golden-fork.png",
           "weight": 100
         }
       ]
