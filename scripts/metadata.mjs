@@ -32,7 +32,7 @@ if (mode === "box") {
     const id = index + 1;
     write(path.join(directory, `${id}.json`), {
       name: `${name} #${id}`,
-      description: "One of the Kumorai, the people who live above the clouds. Traits drawn on chain.",
+      description: "One of the Kumorai, the little tomatoes who grow above the clouds. Traits drawn on chain.",
       image: `ipfs://${cid}/${id}.png`,
       attributes: draw.map((option, category) => ({
         trait_type: table[category].name,
