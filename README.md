@@ -2,11 +2,13 @@
 
 **Only when the clouds part do we see each other.**
 
-The Kumorai are the people who live above the clouds. Each has their own hair, clothes and belongings, but until the clouds part, no one can see anyone else. Every blind box holds one Kumorai. When the sale ends, the clouds clear in a single moment and everyone appears together.
+The Kumorai are little tomatoes growing above the clouds. Each has its own leaves, clothes and belongings, but until the clouds part, no one can see anyone else. Every blind box holds one Kumorai. When the sale ends, the clouds clear in a single moment and everyone appears together.
 
 The name comes from *kumo*, the Japanese word for cloud. The symbol is `KUMO`, and the collection is capped at 10,000.
 
-> Status: in development, not yet deployed to any public network. The current images are placeholders.
+> Status: in development, not yet deployed to any public network. Trait rarities may still change before deployment.
+
+![Six sample Kumorai](assets/preview.png)
 
 ## How it works
 
@@ -23,8 +25,8 @@ A blind box in the style of early Web3: an allowlist sale, then a public sale, t
 | `test/` | Unit, fuzz, invariant and deployment tests |
 | `config/traits.json` | Traits, rarities and layer file names, shared by the contracts and scripts |
 | `config/allowlist.txt` | Allowlisted addresses, currently Anvil's public test accounts |
-| `assets/` | Layers and the box cover, currently placeholders |
-| `scripts/` | Allowlist, placeholder layers, image composition, metadata, upload, local demo |
+| `assets/` | Trait layers, box cover and preview image |
+| `scripts/` | Allowlist, layer drawing, image composition, metadata, upload, local demo |
 
 ## Quick start
 
@@ -41,7 +43,7 @@ npm run demo   # runs the whole flow on a local chain, images end up in build/im
 - **Phases**: the sale can move freely between closed, allowlist and public. After `endSale`, minting is over and cannot be reopened.
 - **Wallet limit**: each wallet's limit covers both phases combined. Transferring an NFT away does not restore the allowance.
 - **Draw**: the result for each category is `keccak256(seed, tokenId, categoryIndex) % 10000`, mapped to an option by weight. Anyone can check an image against `traitsOf(tokenId)`.
-- **Duplicates**: two NFTs may have the same combination. With the current rarity table, about 84 matching pairs are expected among 10,000 NFTs.
+- **Duplicates**: two NFTs may have the same combination. With the current rarity table, about 22 matching pairs are expected among 10,000 NFTs.
 
 ## Fairness
 
@@ -98,8 +100,10 @@ The contracts have not been audited by a third party. Get an audit before deploy
 
 Allowlisted users must include their own proof when minting. Proofs are under `proofs` in `build/allowlist.json`.
 
-## Using the final artwork
+## Artwork
 
-Put the PNG files at `assets/layers/<folder>/<file>`, with names matching `config/traits.json`, and overwrite the placeholders. All layers must be the same size, and all except the background must be transparent. The order of `categories` is the stacking order from back to front. `npm run layers` never overwrites existing files.
+The 70 layers, ten for each of the seven categories, are drawn as vector shapes in `scripts/draw-layers.mjs` and rendered to 1000 × 1000 PNGs in `assets/layers`. The order of `categories` in `config/traits.json` is the stacking order, back to front.
 
-Add or remove traits and change rarities before deployment. The weights in each category must add up to 10000.
+After changing a drawing, run `npm run layers -- --force` to render everything again. Without `--force`, existing files are kept. To use art made elsewhere, save it as `assets/layers/<folder>/<file>`, with the same dimensions as the other layers and transparent wherever nothing is drawn (the background excepted).
+
+Add or remove traits and change rarities before deploying. The weights in each category must add up to 10000.
