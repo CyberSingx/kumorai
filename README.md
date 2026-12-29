@@ -6,7 +6,7 @@ The Kumorai are little tomatoes growing above the clouds. Each has its own leave
 
 The name comes from *kumo*, the Japanese word for cloud. The symbol is `KUMO`, and the collection is capped at 10,000.
 
-> Status: in development, not yet deployed to any public network. Trait rarities may still change before deployment.
+> Status: in development. A full test run is live on Arbitrum Sepolia, a testnet. Nothing is deployed to any mainnet, and the contracts are unaudited. Trait rarities may still change before a mainnet deployment.
 
 ![Six sample Kumorai](assets/preview.png)
 
@@ -22,11 +22,14 @@ A blind box in the style of early Web3: an allowlist sale, then a public sale, t
 | `src/TraitDrawer.sol` | Companion contract: rarity table, randomness, trait draw |
 | `script/Deploy.s.sol` | Deploys both contracts, then writes and locks the rarity table |
 | `script/Manage.s.sol` | Every step after deployment |
+| `script/Rehearsal.s.sol` | Testnet only: plays a whole sale from the deployer's wallet |
 | `test/` | Unit, fuzz, invariant and deployment tests |
 | `config/traits.json` | Traits, rarities and layer file names, shared by the contracts and scripts |
 | `config/allowlist.txt` | Allowlisted addresses, currently Anvil's public test accounts |
 | `assets/` | Trait layers, box cover and preview image |
 | `scripts/` | Allowlist, layer drawing, image composition, metadata, upload, local demo |
+| `scripts/testnet.sh` | The full lifecycle on a testnet, run with `npm run testnet` |
+| `deployments/` | Contract addresses, one file per chain id |
 
 ## Quick start
 
@@ -54,7 +57,32 @@ npm run demo   # runs the whole flow on a local chain, images end up in build/im
 
 The contracts have not been audited by a third party. Get an audit before deploying to mainnet.
 
-## Deploying to Sepolia
+## Testnet deployment
+
+Network: Arbitrum Sepolia (chain id 421614). The source of both contracts is verified on Sourcify.
+
+| Contract | Address |
+| --- | --- |
+| Kumorai | [`0x646C512A29E640D716d5721BBe48dE60894d8d4A`](https://sepolia.arbiscan.io/address/0x646C512A29E640D716d5721BBe48dE60894d8d4A) |
+| TraitDrawer | [`0xB98066B9dC6C4EC6c927594C72218268161F8F01`](https://sepolia.arbiscan.io/address/0xB98066B9dC6C4EC6c927594C72218268161F8F01) |
+
+The complete lifecycle was run on 2026-12-29: deployment, 2 allowlist mints, 3 public mints, end of sale, reveal, and images on IPFS. All five tokens were minted by the project's own test wallet. The sale has ended, so this collection stays at 5 tokens and no more can be minted.
+
+- Randomness from Chainlink VRF: [request](https://sepolia.arbiscan.io/tx/0x7fa799900e9650a99c3b49ed8e3e22fadc9fbdea7e072564b7c936ad05a777a9), [answer](https://sepolia.arbiscan.io/tx/0xb92d280c45ee445031b9d4449329409bf9ccc9027e24a4a89cad62005f26c204)
+- Metadata: `ipfs://bafybeifv5bvklfhse2cz6tawlcunb5nftdr6iob2zq7nfkqsogcgtwztlq/`, not frozen
+
+## Deploying to a testnet
+
+### In one command
+
+`npm run testnet` deploys the contracts, mints five tokens from the deployer's wallet, ends the sale, requests the random number, then composes and publishes the images. It works on Sepolia and Arbitrum Sepolia, whichever `TESTNET_RPC_URL` points to. If it stops halfway, run it again and it continues.
+
+1. Copy `.env.example` to `.env` and set `TESTNET_RPC_URL`, `DEPLOYER` (the wallet's public address) and `PINATA_JWT`.
+2. Store the deployer key in Foundry's encrypted wallet: `cast wallet import deployer --interactive`. Foundry asks for its password while the script runs.
+3. Fund the wallet with test ETH: at least 0.195 on Sepolia or 0.16 on Arbitrum Sepolia. Most of it comes back at the end.
+4. Run `npm run testnet`. **It locks the rarity table permanently**, so check `config/traits.json` first.
+
+### Step by step on Sepolia
 
 1. Copy `.env.example` to `.env` and fill it in, then run `set -a; source .env; set +a`. Create and fund a subscription at [vrf.chain.link](https://vrf.chain.link).
 2. Store the deployer key in Foundry's encrypted wallet: `cast wallet import deployer --interactive`.
@@ -97,6 +125,8 @@ The contracts have not been audited by a third party. Get an audit before deploy
    npm run metadata -- reveal <images CID>
    npm run upload -- build/metadata
    ```
+
+On Arbitrum Sepolia the same steps apply with `--rpc-url "$TESTNET_RPC_URL"`, and with `RPC_URL=$TESTNET_RPC_URL` when composing.
 
 Allowlisted users must include their own proof when minting. Proofs are under `proofs` in `build/allowlist.json`.
 
