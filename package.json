@@ -25,7 +25,8 @@
     "metadata": "node scripts/metadata.mjs",
     "upload": "node scripts/upload.mjs",
     "test": "forge test",
-    "demo": "bash scripts/local-demo.sh"
+    "demo": "bash scripts/local-demo.sh",
+    "testnet": "bash scripts/testnet.sh"
   },
   "license": "MIT"
 }
